@@ -1,0 +1,1 @@
+﻿export class FirebaseStorage{constructor(bucket){this.bucket=bucket;}async save(path,bytes,contentType){await this.bucket.file(path).save(bytes,{metadata:{contentType}});}async read(path){const [bytes]=await this.bucket.file(path).download();return bytes;}async delete(path){await this.bucket.file(path).delete({ignoreNotFound:true});}}

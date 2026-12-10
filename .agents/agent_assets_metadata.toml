@@ -1,0 +1,72 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "M1FVtK3zMZ5cZX4G5hpet"
+uri = "file://.agents/outputs/employees-linked-to-productivity-or-gr.csv"
+type = "table"
+title = "Employees linked to Productivity or GR Activity"
+description = "Read-only export of all 307 matching live employee records. The file separates employee-ID matches from Operator-name matches and flags duplicate-name ambiguity."
+logical_id = "e50dd457-3b38-422d-ab3b-ffd67f4ede37"
+content_hash = "sha256:1f28c413a29ce8de35d36ffb6926d7398afe62d792c47d23db77658c7a143868"
+size = 18985
+mtime_ms = 1792659874029
+storage_uri = "gcs://replit-rams-assets-worf/rams/assets/repl:7d67ca83-667f-4452-9866-2fa3cb386ef1/e50dd457-3b38-422d-ab3b-ffd67f4ede37/2cea48f9-031b-495b-b489-fdd710929f19"
+storage_version_token = "1792659881947432"
+content_type = "text/csv"
+
+[[outputs]]
+id = "ueIY2z57j8bR_mpd_-oxY"
+uri = "file://.cache/duplicate-employee-names.csv"
+type = "table"
+title = "Employees with duplicate names"
+description = "All 228 employee records across 112 duplicate-name groups, with employee number, username, and name."
+logical_id = "efffd257-5d5c-4123-b9e2-6c566cdf9120"
+content_hash = "sha256:a3d37875e2c4a0bbba092f81e50d6cea828dda9616792dfb6d9462ecb5023c1b"
+size = 8118
+mtime_ms = 1793176928004
+storage_uri = "gcs://replit-rams-assets-worf/rams/assets/repl:7d67ca83-667f-4452-9866-2fa3cb386ef1/efffd257-5d5c-4123-b9e2-6c566cdf9120/ef4b1f7f-1046-44a6-84e0-2b18ca7e0b92"
+storage_version_token = "1793176937697211"
+content_type = "text/csv"
+
+[[outputs]]
+id = "4hwXqT8TIWqcNvmTPBoJu"
+uri = "file://.cache/Productivity_Movements_2026-10-28_0600_to_2026-10-29_0600.xlsx"
+type = "table"
+title = "Productivity movements report"
+description = "Direct database export for 28 Oct 2026 06:00 to 29 Oct 2026 06:00, with four movement detail sheets and a system-calculated bar chart."
+logical_id = "51d3e31d-99c2-4379-a84b-1de47b5bd893"
+content_hash = "sha256:0bab59bc3e424fe9561cca2a045fe3471838f1b750775349e9bf62651207b7c1"
+size = 5297721
+mtime_ms = 1793258695577
+storage_uri = "gcs://replit-rams-assets-worf/rams/assets/repl:7d67ca83-667f-4452-9866-2fa3cb386ef1/51d3e31d-99c2-4379-a84b-1de47b5bd893/b9121535-2b84-4422-9f6f-e2a31f7eb187"
+storage_version_token = "1793258741831653"
+content_type = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+
+[[outputs]]
+id = "CK_oGsw9yCE_5qaNlvjMi"
+uri = "file://generated-artifacts/Productivity_Movements_2026-10-28_0600_to_2026-10-29_0600.xlsx"
+type = "table"
+title = "Productivity movements report"
+description = "Excel report with four movement detail sheets and a system-calculated bar chart for 28–29 October 2026."
+logical_id = "e7dc0491-4390-4cae-a2e8-e30590e7db31"
+content_hash = "sha256:0bab59bc3e424fe9561cca2a045fe3471838f1b750775349e9bf62651207b7c1"
+size = 5297721
+mtime_ms = 1793258908666
+storage_uri = "gcs://replit-rams-assets-worf/rams/assets/repl:7d67ca83-667f-4452-9866-2fa3cb386ef1/e7dc0491-4390-4cae-a2e8-e30590e7db31/8f68acea-48c8-4484-ac3b-32bba45e7882"
+storage_version_token = "1793258931754258"
+content_type = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+
+[[outputs]]
+id = "P2nJ82pYx0DWUzbz8UrNQ"
+uri = "file://generated-artifacts/Productivity_Movements_2026-10-28_0600_to_2026-10-29_0600_system_counted_only.xlsx"
+type = "table"
+title = "Productivity movements — system-counted only"
+description = "Same reporting window and summary chart. The four movement sheets contain only rows counted by the system."
+logical_id = "6c73d614-525b-4322-9059-8a6fd2245b1d"
+content_hash = "sha256:f8ab0a8f43209ea1e6569d7308249f59a03b6bd862419b539c8daf931819041f"
+size = 3250118
+mtime_ms = 1793259751134
+storage_uri = "gcs://replit-rams-assets-worf/rams/assets/repl:7d67ca83-667f-4452-9866-2fa3cb386ef1/6c73d614-525b-4322-9059-8a6fd2245b1d/358d692f-c144-4674-991b-355ef34af6d3"
+storage_version_token = "1793259767967354"
+content_type = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"

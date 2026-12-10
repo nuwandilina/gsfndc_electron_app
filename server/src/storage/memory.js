@@ -1,0 +1,1 @@
+﻿export class MemoryStorage{constructor(){this.files=new Map();}async save(path,bytes,contentType){this.files.set(path,{bytes:Buffer.from(bytes),contentType});}async read(path){const x=this.files.get(path);return x?Buffer.from(x.bytes):null;}async delete(path){this.files.delete(path);}}

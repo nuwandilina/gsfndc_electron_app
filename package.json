@@ -1,0 +1,19 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "This is a web version of the former Windows HTA app, which is now retired. Its Access data has been migrated to the Firebase project `gsfwmsoperations`. Every form, page, chart, report and Excel workbook is kept identical: the same markup, CSS classes, field ids, wording and calculations.",
+  "main": "index.js",
+  "workspaces": [
+    "artifacts/mockup-sandbox"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pg": "^8.23.1",
+    "pg-query-stream": "^4.17.1"
+  }
+}

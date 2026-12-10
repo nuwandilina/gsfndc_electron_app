@@ -1,0 +1,15 @@
+- [Imported build artifacts](imported-build-artifacts.md) — partly tracked frontend output can become inconsistent after workspace restoration; use fully generated ignored output.
+- [Productivity duplicate identity](productivity-duplicates.md) — deduplicate complete normalized activity rows, not movement IDs alone, because a movement may produce multiple legitimate events.
+- [SHU productivity duration](shu-productivity-duration.md) — calculate duration from consecutive SHU MovementCompleted events for each employee, even when movement IDs differ.
+- [Operator productivity gaps](operator-productivity-count-parity.md) — show genuine intervals only; omit the first movement without a prior ending event.
+- [Supabase shared storage](supabase-shared-storage.md) — development and published environments share Supabase; use the IPv4 session pooler with verified TLS.
+- [Employee import throughput](employee-import-throughput.md) — large employee imports over shared Supabase need conflict-safe batched inserts after identifier comparison.
+- [Productivity username reconciliation](productivity-username-reconciliation.md) — reconcile a username mismatch only when the Excel username equals the existing employee number.
+- [Import batch retry safety](import-batch-retries.md) — row deduplication does not preserve accurate totals after a lost response; bind saved batch results to retry IDs and payloads.
+- [Shared productivity dashboard calculation](shared-productivity-dashboard-calculation.md) — both login reports can reuse Ideal Time results; invalidate the short cache when source data changes.
+- [Team leader productivity access](team-leader-productivity-access.md) — team leaders can view operator productivity reports only for employees whose reporting line matches their account.
+- [Preserve existing operations](preserve-existing-operations.md) — extend functionality without changing established operations unless the user explicitly requests it.
+- [Account registration policy](account-registration-policy.md) — public self-registration is disabled; staff must create employee accounts through existing forms.
+- [Inbound receiving planning](inbound-receiving-planning.md) — user chose budget-proportional reverse volumes and a manually entered revised-target head count.
+- [Productivity autocomplete](productivity-autocomplete.md) — coalesce refreshes and prepare distinct suggestions in the background; avoid full-history scans per keystroke.
+- [Nested client dependency installs](nested-client-package-install.md) — the package installer targets the workspace root; keep nested app dependencies and lockfiles in that app.

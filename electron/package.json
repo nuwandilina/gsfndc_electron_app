@@ -1,0 +1,34 @@
+{
+  "name": "gsf-ndc-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Desktop shell for the shared GSF NDC Warehouse Operations web application.",
+  "author": "GSF NDC",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "test": "node --test",
+    "dist": "electron-builder --win nsis"
+  },
+  "build": {
+    "appId": "com.gsf.ndc.warehouseoperations",
+    "productName": "GSF NDC Warehouse Operations",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.cjs",
+      "navigation.cjs",
+      "app-config.json",
+      "!node_modules/**/*"
+    ],
+    "win": {
+      "target": "nsis"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  }
+}
